@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Aliva Priva Jardin",
+    "price": 47043,
+    "photo": "https://i.postimg.cc/C586H0Xs/r3.png",
+    "text": "Jakarta Garden City Street, Cakung.Pulo Gadung,Jakarta Timur,DKI Jakarta"
+  },
+  {
+    "id": 2,
+    "name": "Asatti Garden City",
+    "price": 66353,
+   "photo": "https://i.postimg.cc/kX8kWNdX/r2.png",
+    "text": "Lightweight running shoes with breathable mesh and great grip."
+  },
+  {
+    "id": 3,
+    "name": "Citralan Puri Serang",
+    "price": 35853,
+     "photo": "https://i.postimg.cc/mgY8g8WK/r1.png",
+    "text": "Adjustable aluminum stand perfect for phones and small tablets."
+  },
+   {
+    "id": 4,
+    "name": "Aliva Priva Jardin",
+    "price": 47043,
+    "photo": "https://i.postimg.cc/mgY8g8WK/r1.png",
+    "text": "Jakarta Garden City Street, Cakung.Pulo Gadung,Jakarta Timur,DKI Jakarta"
+  },
+  {
+    "id": 5,
+    "name": "Asatti Garden City",
+    "price": 66353,
+    "photo": "https://i.postimg.cc/kX8kWNdX/r2.png",
+    "text": "Lightweight running shoes with breathable mesh and great grip."
+  },
+  {
+    "id": 6,
+    "name": "Citralan Puri Serang",
+    "price": 35853,
+    "photo": "https://i.postimg.cc/C586H0Xs/r3.png",
+    "text": "Adjustable aluminum stand perfect for phones and small tablets."
+  }
+]
