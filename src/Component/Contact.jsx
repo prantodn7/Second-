@@ -5,7 +5,7 @@ import contact from '../assets/public/contact.jpg'
 
 const Contact = () => {
     return (
-        <div className='flex-1 md:flex justify-center items-center gap-10 m-3 mt-10 '>
+        <div className='flex-1 md:flex justify-center items-center gap-10 m-3 mt-10 ' id='Contact'>
             <div>
                 <div className='mb-5 text-center md:text-start space-y-2'>
                     <h2 className='text-3xl text-amber-400 font-semibold'>Our Contact Us</h2>

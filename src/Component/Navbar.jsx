@@ -25,15 +25,16 @@ const Navbar = () => {
                     <a href="#Value" className='cursor-pointer hover:text-gray-400'>Our Value</a>
                     <a href="#Contact" className='cursor-pointer hover:text-gray-400'>Contact Us</a>
                     <a href="#Getstart" className='cursor-pointer hover:text-gray-400'>Get Started</a>
-                    <button className=' px-5 py-2 text-white rounded transform duration-300 cursor-pointer hover:scale-125 bg-linear-to-r from-cyan-500 to-blue-500'>Contact</button>
+                    <button className=' px-5 py-2 text-white rounded transform duration-300 cursor-pointer hover:scale-125 bg-linear-to-r from-cyan-500 to-blue-500'><a href="#Contact">Contact</a></button>
+                    
                 </ul>
                 <img src={icone} onClick={()=>setshowmenu(true)} alt="" className='md:hidden cursor-pointer w-7' />
                 
                 
             </div>
-            <div className={`md:hidden ${showmenu ? 'fixed w-[150px] h-[230px]' :' w-0 h-0'}  overflow-hidden  bg-white rounded ml-[255px] mt-[-32px]`}>
+            <div className={`md:hidden ${showmenu ? 'fixed w-[150px] h-[250px]' :' w-0 h-0'}  overflow-hidden  bg-white rounded ml-[255px] mt-[-32px]`}>
                 <div className='p-3 flex justify-end'>
-                    <button onClick={()=>setshowmenu(false)}><img src={cross} className='w-6 font-bold cursor-pointer' alt="" /></button>
+                    <button onClick={()=>setshowmenu(false)}><img src={cross} className='w-5 font-bold  cursor-pointer' alt="" /></button>
                 </div>
                 <ul className='flex flex-col items-center space-y-2  '>
                     <a onClick={()=>setshowmenu(false)} href="#Residen" className='cursor-pointer hover:text-gray-400 inline-block'>Residencies</a>

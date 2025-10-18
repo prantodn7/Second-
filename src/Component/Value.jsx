@@ -5,7 +5,7 @@ import { AiOutlineClose, AiOutlineCloseCircle } from 'react-icons/ai';
 
 const Value = () => {
     return (
-        <div className='flex-1 md:flex justify-center items-center gap-10 m-3 mt-10 '>
+        <div className='flex-1 md:flex justify-center items-center gap-10 m-3 mt-10 ' id='Value'>
             <div>
                  <img className='w-[650px] h-[480px] rounded-t-full border-6 border-gray-500 ' src={value} alt="" />
             </div>

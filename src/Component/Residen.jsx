@@ -38,7 +38,7 @@ const Residen = () => {
             .then(data => setdata(data))
     }, [])
     return (
-        <div className=' flex-col justify-center  mb-10'>
+        <div className=' flex-col justify-center  mb-10' id='Residen'>
 
             <div className=''>
                 <div className='md:flex justify-around   ml-42 md:ml-0 gap-10'>
